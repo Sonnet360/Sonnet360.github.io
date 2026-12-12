@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Савелий Савин">
+  <rect width="64" height="64" fill="#e9e6dc"/>
+  <circle cx="26" cy="34" r="16" fill="#17180f"/>
+  <circle cx="38" cy="26" r="16" fill="#d6392a" fill-opacity="0.92"/>
+  <circle cx="38" cy="26" r="16" fill="none" stroke="#e9e6dc" stroke-opacity="0.55" stroke-width="1"/>
+</svg>
