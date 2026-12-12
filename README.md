@@ -1,6 +1,6 @@
 # aeroflot2021.github.io
 
-Портфолио Савелия Савина — [aeroflot2021.github.io](https://aeroflot2021.github.io/).
+Портфолио Aeroflot2021 — [aeroflot2021.github.io](https://aeroflot2021.github.io/).
 
 Статический сайт без сборки: один HTML, один CSS, один JS и самохостящиеся шрифты.
 Двуязычный (RU по умолчанию, EN по кнопке), тема — рисограф в две краски.
@@ -22,4 +22,4 @@ assets/fonts/       Unbounded, Golos Text, JetBrains Mono (woff2)
 python -m http.server 8000
 ```
 
-© 2026 Савелий Савин
+© 2026 Аэрофлот

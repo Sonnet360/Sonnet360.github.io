@@ -1,7 +1,7 @@
 /* RU / EN switch. Russian is the original text, English lives in data-en. */
 
 (function () {
-  var STORE_KEY = "saveliy-lang";
+  var STORE_KEY = "aeroflot-lang";
   var nodes = [].slice.call(document.querySelectorAll("[data-en]"));
   var ghosts = [].slice.call(document.querySelectorAll("[data-ghost-en]"));
   var metaDescription = document.querySelector('meta[name="description"]');
@@ -9,12 +9,12 @@
 
   var copy = {
     ru: {
-      title: "Савелий Савин — ИИ-инструменты на русском",
-      description: "Портфолио Савелия Савина (Aeroflot2021): плагины для DeepSeek Harness, русификаторы ИИ-редакторов, локальные модели. Открытый код на GitHub."
+      title: "Аэрофлот — ИИ-инструменты на русском",
+      description: "Портфолио Aeroflot2021: плагины для DeepSeek Harness, русификаторы ИИ-редакторов, локальные модели. Открытый код на GitHub."
     },
     en: {
-      title: "Saveliy Savin — AI tools in Russian",
-      description: "Portfolio of Saveliy Savin (Aeroflot2021): DeepSeek Harness plugins, Russian localization for AI editors, local models. Open source on GitHub."
+      title: "Aeroflot — AI tools in Russian",
+      description: "Portfolio of Aeroflot (Aeroflot2021): DeepSeek Harness plugins, Russian localization for AI editors, local models. Open source on GitHub."
     }
   };
 
