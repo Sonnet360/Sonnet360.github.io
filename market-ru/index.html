@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dsh-market-ru — русский Plugin Market для DeepSeek Harness</title>
+<meta name="description" content="Плагин dsh-market-ru: 15 000+ описаний плагинов DeepSeek Harness по-русски, русский поиск, свой словарь переводов, избранное, проверка безопасности и резервная копия настроек. Открытый код, MIT.">
+<meta name="author" content="Савелий Савин">
+<meta name="keywords" content="DeepSeek Harness, DSH, плагин, русификация, marketplace, dsh-market-ru, русский интерфейс, MIT">
+<meta name="theme-color" content="#FAF9F5">
+<link rel="canonical" href="https://sonnet360.github.io/market-ru/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="dsh-market-ru — русский Plugin Market для DeepSeek Harness">
+<meta property="og:description" content="Русский магазин плагинов DSH: перевод каталога, поиск с опечатками, свой словарь, избранное и безопасность — один плагин.">
+<meta property="og:url" content="https://sonnet360.github.io/market-ru/">
+<meta property="og:image" content="https://sonnet360.github.io/assets/market-ru/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "dsh-market-ru",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareVersion": "4.0.0",
+  "license": "https://opensource.org/licenses/MIT",
+  "url": "https://github.com/Sonnet360/dsh-market-ru",
+  "description": "Русская локализация магазина плагинов DeepSeek Harness: перевод каталога, русский поиск, словарь переводов, избранное и проверка безопасности.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+  "author": { "@type": "Person", "name": "Савелий Савин", "url": "https://sonnet360.github.io/" }
+}
+</script>
+<script>
+  try {
+    if (localStorage.getItem("saveliy-lang") === "en") {
+      document.documentElement.lang = "en";
+      document.documentElement.dataset.lang = "en";
+    }
+  } catch (error) {}
+</script>
+<script src="../assets/site.js" defer></script>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  .pd { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  .pd-hero { padding: 72px 0 40px; }
+  .pd-hero h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.02; margin: 0 0 18px; letter-spacing: -.03em; }
+  .pd-hero p.lede { font-size: clamp(17px, 2.2vw, 21px); max-width: 62ch; }
+  .pd-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+  .pd-badge { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 12.5px; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(20,20,19,.18); color: inherit; text-decoration: none; opacity: .85; }
+  .pd-cta { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-top: 8px; }
+  .pd-shot { width: 100%; border-radius: 18px; border: 1px solid rgba(20,20,19,.12); display: block; }
+  .pd-shots { display: grid; gap: 18px; grid-template-columns: 1fr 1fr; margin: 28px 0 8px; }
+  @media (max-width: 760px) { .pd-shots { grid-template-columns: 1fr; } }
+  .pd-card { border: 1px solid rgba(20,20,19,.12); border-radius: 16px; padding: 20px 22px; }
+  .pd-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 22px; }
+  .pd-card h3 { margin: 0 0 8px; font-size: 17px; }
+  .pd-card p { margin: 0; opacity: .82; font-size: 15px; line-height: 1.5; }
+  pre.pd-code { background: #141413; color: #F3F1EA; padding: 18px 20px; border-radius: 14px; overflow-x: auto; font-size: 14px; line-height: 1.55; }
+  pre.pd-code code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+  .pd-note { font-size: 14px; opacity: .7; }
+  .pd-faq dt { font-weight: 600; margin-top: 16px; }
+  .pd-faq dd { margin: 6px 0 0; opacity: .82; }
+  .pd-foot { padding: 48px 0 64px; font-size: 14px; opacity: .7; }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="shell site-head__inner">
+    <a class="wordmark" href="../index.html">
+      <span class="wordmark__name">Савелий Савин</span>
+      <span class="wordmark__handle mono">Sonnet360</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="../index.html#work" data-en="Work">Работы</a>
+      <a href="#features" data-en="Features">Возможности</a>
+      <a href="#install" data-en="Install">Установка</a>
+      <a href="#faq" data-en="FAQ">Вопросы</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="pd-hero">
+    <div class="pd">
+      <p class="mono" style="margin:0 0 12px;opacity:.6">DSH-плагин · bundle · MIT · JavaScript</p>
+      <h1>dsh-market-ru</h1>
+      <p class="lede" data-en="The Plugin Market inside DeepSeek Harness — in Russian. Catalog translation, smart Russian search, your own glossary, favorites and metadata-based safety checks. One plugin, no patches to the market itself.">Магазин плагинов внутри DeepSeek Harness — по-русски. Перевод каталога, умный русский поиск, свой словарь, избранное и проверка безопасности по метаданным. Один плагин, без правок самого магазина.</p>
+
+      <div class="pd-badges">
+        <a class="pd-badge" href="https://github.com/Sonnet360/dsh-market-ru/releases/latest">release v4.0.0</a>
+        <a class="pd-badge" href="https://github.com/Sonnet360/dsh-market-ru">GitHub</a>
+        <a class="pd-badge" href="https://github.com/Sonnet360/dsh-market-ru/blob/main/LICENSE">MIT</a>
+        <span class="pd-badge">140 автотестов</span>
+        <span class="pd-badge">15 402 перевода</span>
+      </div>
+
+      <p class="pd-cta">
+        <a class="link-strong" href="#install" data-en="Install in a minute">Установить за минуту</a>
+        <a class="link-quiet" href="https://github.com/Sonnet360/dsh-market-ru/releases/latest" data-en="Download the release">Скачать релиз</a>
+        <a class="link-quiet" href="https://github.com/Sonnet360/dsh-market-ru" data-en="Star on GitHub">Поставить ⭐ на GitHub</a>
+      </p>
+
+      <div class="pd-shots">
+        <figure style="margin:0">
+          <img class="pd-shot" src="../assets/market-ru/settings-light.png" alt="Настройки dsh-market-ru, светлая тема: восемь подразделов" loading="lazy">
+          <figcaption class="pd-note" style="margin-top:8px">Панель «Русификация»: восемь подразделов</figcaption>
+        </figure>
+        <figure style="margin:0">
+          <img class="pd-shot" src="../assets/market-ru/settings-dark.png" alt="Настройки dsh-market-ru, тёмная тема" loading="lazy">
+          <figcaption class="pd-note" style="margin-top:8px">Тёмная тема наследует токены DSH</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="pd">
+      <div class="section__head">
+        <h2 class="section__title" data-en="What it does">Что умеет</h2>
+        <p class="section__intro" data-en="Everything below works offline on top of the built-in market — no API keys required for the basics.">Всё это работает поверх штатного рынка и без обязательных ключей API.</p>
+      </div>
+      <div class="pd-grid">
+        <div class="pd-card">
+          <h3 data-en="Catalog translation">Перевод каталога</h3>
+          <p data-en="15 402 descriptions, categories and feature red lines are translated in advance; new items are translated on the fly and cached in your profile.">15 402 описания, категории и «красные линии» возможностей переведены заранее; новые строки — на лету с кэшем в профиле.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Russian search">Русский поиск</h3>
+          <p data-en="Search «резервное копирование» or «таймеры»: EN↔RU synonyms expand the query, typos and morphology are handled, history is kept.">Ищи «резервное копирование» или «таймеры»: синонимы EN↔RU разворачивают запрос, опечатки и морфология учитываются, история сохраняется.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Your own glossary">Свой словарь</h3>
+          <p data-en="Up to 2000 terms that always win over machine translation; import and export as JSON to move between machines.">До 2000 терминов, которые всегда важнее машинного перевода; импорт и экспорт JSON для переноса между машинами.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Favorites">Избранное</h3>
+          <p data-en="Star plugins in search results, keep a list, and get a ★ mark right on the market card.">Звёздочка в результатах поиска, отдельный список и ★-метка прямо в карточке рынка.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Safety checks">Проверка безопасности</h3>
+          <p data-en="Static analysis of plugin metadata: 🟢 nothing found, 🟡 needs attention, 🔴 potentially dangerous, ⚪ not enough data. No false guarantees.">Статический анализ метаданных: 🟢 «находок нет», 🟡 «требует внимания», 🔴 «потенциально опасно», ⚪ «недостаточно данных». Без ложных гарантий.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Release history">История обновлений</h3>
+          <p data-en="Reads a plugin's CHANGELOG and shows versions, dates and changes right in the card.">Читает CHANGELOG плагина и показывает версии, даты и изменения прямо в карточке.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Provider chain">Цепочка переводчиков</h3>
+          <p data-en="Google, gtx, MyMemory, Bing, Yandex, LibreTranslate or any OpenAI-compatible API: primary plus fallbacks in order, with cache and connection tests.">Google, gtx, MyMemory, Bing, Яндекс, LibreTranslate или любой OpenAI-совместимый API: основной и резервные по порядку, с кэшем и проверкой соединения.</p>
+        </div>
+        <div class="pd-card">
+          <h3 data-en="Settings backup">Бэкап настроек</h3>
+          <p data-en="Export every option to a JSON file, import it on another computer with validation, or reset to defaults — favorites, glossary and history survive a reset.">Экспорт всех опций в JSON, импорт с проверкой на другом компьютере и сброс к значениям по умолчанию — избранное, словарь и история при сбросе сохраняются.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install">
+    <div class="pd">
+      <div class="section__head">
+        <h2 class="section__title" data-en="Install">Установка</h2>
+        <p class="section__intro" data-en="Any of the three ways works; all of them install version 4.0.0.">Подойдёт любой из трёх способов — все ставят версию 4.0.0.</p>
+      </div>
+      <h3 class="mono" style="font-size:14px;opacity:.7;margin-bottom:8px" data-en="From a git URL">Из git-репозитория</h3>
+      <pre class="pd-code"><code>dsh plugin --profile desktop add github:Sonnet360/dsh-market-ru</code></pre>
+      <h3 class="mono" style="font-size:14px;opacity:.7;margin:22px 0 8px" data-en="From a local folder">Из локальной папки</h3>
+      <pre class="pd-code"><code>git clone https://github.com/Sonnet360/dsh-market-ru.git
+dsh plugin --profile desktop add ./dsh-market-ru</code></pre>
+      <h3 class="mono" style="font-size:14px;opacity:.7;margin:22px 0 8px" data-en="Through the built-in market">Через встроенный рынок</h3>
+      <p data-en="Open the Plugin Market and install «dsh-market-ru» — the catalog entry is submitted and waiting for review.">Открой Plugin Market и установи «dsh-market-ru» — заявка в каталог отправлена и ждёт ревью.</p>
+      <p class="pd-note" style="margin-top:18px" data-en="After installing, restart DeepSeek Harness. The section lives in the native settings window: Settings → Русификация.">После установки перезапусти DeepSeek Harness. Раздел живёт в штатном окне настроек: «Настройки → Русификация».</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="pd">
+      <div class="section__head">
+        <h2 class="section__title" data-en="Questions">Вопросы</h2>
+      </div>
+      <dl class="pd-faq">
+        <dt data-en="Do I need an API key?">Нужен ли ключ API?</dt>
+        <dd data-en="No. 15 402 strings are bundled and translated offline; the cache covers the rest. Keys are only needed if you want fresh strings translated by an external provider.">Нет. 15 402 строки встроены и переведены офлайн, остальное покрывает кэш. Ключи нужны, только если хочешь переводить новые строки внешним провайдером.</dd>
+        <dt data-en="Does it patch the market?">Он патчит рынок?</dt>
+        <dd data-en="No. The plugin works over the stock market through supported host routes and client extension points. Removing the plugin returns everything to stock look.">Нет. Плагин работает поверх штатного рынка через поддерживаемые маршруты хоста и точки расширения клиента. Удали плагин — всё вернётся к штатному виду.</dd>
+        <dt data-en="Which DSH version is required?">Какая версия DSH нужна?</dt>
+        <dd data-en="Any build with dshmarket 1.87 or newer; Node.js 22+ in the app runtime.">Любая сборка с dshmarket 1.87 или новее; Node.js 22+ в рантайме приложения.</dd>
+        <dt data-en="Is it free?">Это бесплатно?</dt>
+        <dd data-en="Yes, MIT license. Star the repo if it saves you time.">Да, лицензия MIT. Поставь ⭐ репозиторию, если экономит время.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="pd-foot">
+    <div class="pd">
+      <p><a class="link-strong" href="https://github.com/Sonnet360/dsh-market-ru">github.com/Sonnet360/dsh-market-ru</a> · <a class="link-quiet" href="https://github.com/Sonnet360/dsh-market-ru/releases/latest">релиз 4.0.0</a> · <a class="link-quiet" href="../index.html">портфолио</a></p>
+      <p data-en="Built by Saveliy Savin. MIT, no telemetry, no analytics.">Сделал Савелий Савин. MIT, без телеметрии и аналитики.</p>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
