@@ -6,15 +6,16 @@
   var ghosts = [].slice.call(document.querySelectorAll("[data-ghost-en]"));
   var metaDescription = document.querySelector('meta[name="description"]');
   var root = document.documentElement;
+  var isHome = !!document.getElementById("hero-print");
 
   var copy = {
     ru: {
-      title: "Аэрофлот — ИИ-инструменты на русском",
-      description: "Портфолио Aeroflot2021: плагины для DeepSeek Harness, русификаторы ИИ-редакторов, локальные модели. Открытый код на GitHub."
+      title: "Sonnet360 — ИИ-инструменты на русском",
+      description: "Портфолио Sonnet360: плагины для DeepSeek Harness, русификаторы ИИ-редакторов, локальные модели. Открытый код на GitHub."
     },
     en: {
-      title: "Aeroflot — AI tools in Russian",
-      description: "Portfolio of Aeroflot (Aeroflot2021): DeepSeek Harness plugins, Russian localization for AI editors, local models. Open source on GitHub."
+      title: "Sonnet360 — AI tools in Russian",
+      description: "Portfolio of Sonnet360: DeepSeek Harness plugins, Russian localization for AI editors, local models. Open source on GitHub."
     }
   };
 
@@ -40,9 +41,11 @@
 
     root.setAttribute("lang", next);
     root.setAttribute("data-lang", next);
-    document.title = copy[next].title;
-    if (metaDescription) {
-      metaDescription.setAttribute("content", copy[next].description);
+    if (isHome) {
+      document.title = copy[next].title;
+      if (metaDescription) {
+        metaDescription.setAttribute("content", copy[next].description);
+      }
     }
 
     [].forEach.call(document.querySelectorAll("[data-set-lang]"), function (button) {
